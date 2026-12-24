@@ -4,19 +4,7 @@
 ***
 ✧⠀⠀ colour my [tree](https://colormytree.me/2026/01JE32Z1C150VZKFEDHDKSSMAH) :3c
 
-<details>
-
-<summary>⠀⠀safe server boundaries</summary>
-
-### Minors IWEC or just DNI.
-
-Short interactions if anything
-
-I feel as though it is a given to not be weird and mind your words
-
-I block freely
-
-</details>
+Minors IWEC or just DNI.
 
 ***
 <p align="left">
