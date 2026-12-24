@@ -3,9 +3,6 @@
 
 ***
 ✧⠀⠀ colour my [tree](https://colormytree.me/2026/01JE32Z1C150VZKFEDHDKSSMAH) :3c
-
-Minors IWEC or just DNI.
-
 ***
 <p align="left">
   <a href="https://github.com/kittinan/spotify-github-profile">
